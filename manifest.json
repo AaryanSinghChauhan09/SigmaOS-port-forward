@@ -5,8 +5,8 @@
   "version": "1.2.0",
   "author": "Ryan Hughes",
   "license": "MIT",
-  "repository": "https://github.com/omacom-io/omarchy-port-forward-plugin",
-  "description": "Manage SSH port forwards from the Omarchy bar: toggle tunnels on/off, edit destinations, and bounce a local port between remote hosts without keeping a terminal open.",
+  "repository": "https://github.com/omacom-io/sigmaos-port-forward-plugin",
+  "description": "Manage SSH port forwards from the SigmaOS bar: toggle tunnels on/off, edit destinations, and bounce a local port between remote hosts without keeping a terminal open.",
   "kinds": [
     "bar-widget"
   ],

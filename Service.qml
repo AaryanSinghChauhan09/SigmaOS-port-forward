@@ -6,10 +6,10 @@ import qs.Commons
 // Headless controller for the Port Forwarding widget.
 //
 // Each forward is defined by the user and persisted to
-// ~/.config/omarchy/port-forwards.json. Turning a forward on launches its
+// ~/.config/sigmaos/port-forwards.json. Turning a forward on launches its
 // `ssh -N -L ...` inside a TRANSIENT SYSTEMD USER SERVICE
-// (omarchy-pf-<id>.service via `systemd-run --user`). That deliberately
-// decouples the tunnel's lifetime from omarchy-shell: the tunnel survives a
+// (sigmaos-pf-<id>.service via `systemd-run --user`). That deliberately
+// decouples the tunnel's lifetime from sigmaos-shell: the tunnel survives a
 // shell reload or crash, and on startup we reconcile our UI against what
 // systemd reports is actually running — so a tunnel that outlived the shell is
 // picked back up instead of colliding with itself.
@@ -32,7 +32,7 @@ Item {
   id: root
 
   readonly property string home: Quickshell.env("HOME") || ""
-  readonly property string storePath: home + "/.config/omarchy/port-forwards.json"
+  readonly property string storePath: home + "/.config/sigmaos/port-forwards.json"
 
   // Normalized list of forward definitions.
   property var forwards: []
@@ -89,7 +89,7 @@ Item {
   }
 
   function unitName(id) {
-    return "omarchy-pf-" + String(id).replace(/[^A-Za-z0-9_-]/g, "_")
+    return "sigmaos-pf-" + String(id).replace(/[^A-Za-z0-9_-]/g, "_")
   }
 
   // --- definition model ----------------------------------------------------
@@ -241,7 +241,7 @@ Item {
     var unit = unitName(f.id)
     var ssh = forwardCommand(f, trustHostKey === true)
     var quoted = ssh.map(function(a) { return Util.shellQuote(a) }).join(" ")
-    var desc = "omarchy port forward: " + forwardTitle(f)
+    var desc = "sigmaos port forward: " + forwardTitle(f)
 
     // Everything runs as ONE sequenced shell command: stop every unit that
     // could hold the port — the forward's own unit (restart after an edit, or
