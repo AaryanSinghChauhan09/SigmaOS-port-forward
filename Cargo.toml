@@ -1,0 +1,11 @@
+[package]
+name = "sigmaos-port-forward"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS component: SigmaOS-port-forward"
+[[bin]]
+name = "sigmaos-port-forward"
+path = "src/main.rs"
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
