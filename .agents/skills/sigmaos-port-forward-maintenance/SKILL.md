@@ -1,6 +1,6 @@
 ---
 name: sigmaos-port-forward-maintenance
-description: Maintain SigmaOS-port-forward (sigmaos): Maintain SigmaOS-port-forward implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-port-forward (sigmaos): Maintain SigmaOS-port-forward implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-port-forward Maintenance & Parity Skill
