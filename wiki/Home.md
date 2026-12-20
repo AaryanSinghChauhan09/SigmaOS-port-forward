@@ -1,6 +1,6 @@
 # SigmaOS-port-forward
 
-SigmaOS -port-forward component.
+> Forked from AaryanSinghChauhan09/SigmaOS-port-forward-plugin (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
