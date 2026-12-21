@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -port-forward component
+- **Description:** Scaffold stub - network port-forwarding component (implementation pending)
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `port-forward` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
