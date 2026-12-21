@@ -1,6 +1,6 @@
 [component]
 name = "port-forward"
-description = "> Forked from AaryanSinghChauhan09/SigmaOS-port-forward-plugin (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-port-forward — Network component for SigmaOS."
 id = "sigmaos-port-forward"
 kind = "component"
 license = "GPL-3.0-or-later"
