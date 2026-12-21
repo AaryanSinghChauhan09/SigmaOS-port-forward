@@ -1,7 +1,5 @@
 # SigmaOS port-forward-plugin
 
-> Forked from AaryanSinghChauhan09/SigmaOS-port-forward-plugin (MIT). See `SIGMAOS_FORK.md`.
-
 A little bar widget for managing SSH port forwards without keeping a terminal
 open. Define forwards once, then flip them on/off from the bar.
 
