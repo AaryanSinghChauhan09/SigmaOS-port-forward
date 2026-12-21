@@ -1,6 +1,6 @@
 # SigmaOS-port-forward Component Wiki
 
-SigmaOS SigmaOS-port-forward component
+Scaffold stub - network port-forwarding component (implementation pending)
 
 ## Overview
 
