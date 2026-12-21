@@ -1,6 +1,6 @@
 [component]
 name = "port-forward"
-description = "SigmaOS-port-forward — Network component for SigmaOS."
+description = "Scaffold stub - network port-forwarding component (implementation pending)"
 id = "sigmaos-port-forward"
 kind = "component"
 license = "GPL-3.0-or-later"
