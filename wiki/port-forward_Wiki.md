@@ -6,7 +6,7 @@ Scaffold stub - network port-forwarding component (implementation pending)
 
 SigmaOS-port-forward is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-port-forward`
 
 **Depends on:** (none)
 
