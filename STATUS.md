@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Scaffold stub - network port-forwarding component (implementation pending)
+- **Description:** Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `port-forward` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
