@@ -1,5 +1,5 @@
 [component]
-name = "port-forward"
+name = "SigmaOS-port-forward"
 description = "Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports"
 id = "sigmaos-port-forward"
 kind = "component"
