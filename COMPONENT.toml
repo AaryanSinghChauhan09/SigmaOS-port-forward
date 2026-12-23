@@ -1,6 +1,6 @@
 [component]
 name = "port-forward"
-description = "Scaffold stub - network port-forwarding component (implementation pending)"
+description = "Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports"
 id = "sigmaos-port-forward"
 kind = "component"
 license = "GPL-3.0-or-later"
@@ -15,4 +15,4 @@ provides = ["sigmaos-port-forward"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
+status = "Alpha"
