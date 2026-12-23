@@ -3,6 +3,7 @@ name = "SigmaOS-port-forward"
 description = "Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports"
 id = "sigmaos-port-forward"
 kind = "component"
+language = "shell"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
