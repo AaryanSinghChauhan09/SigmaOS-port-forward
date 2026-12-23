@@ -15,4 +15,4 @@ provides = ["sigmaos-port-forward"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
