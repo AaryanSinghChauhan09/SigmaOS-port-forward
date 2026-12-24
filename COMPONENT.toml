@@ -16,4 +16,5 @@ provides = ["sigmaos-port-forward"]
 depends_on = []
 
 [maturity]
-status = "Alpha"
+status = "Beta"
+test_evidence = "CI store-schema gate: port-forwards.schema.json + tools/validate-store.py validate example store and reject invalid fixture (run 51571267730); QML panel implements ssh -L tunnels via transient systemd user units"
