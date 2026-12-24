@@ -64,7 +64,8 @@ Architectural and reliability patterns inspired by mature open-source components
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
+- **Declared maturity:** `Beta`
+- **Test evidence:** CI store-schema gate: port-forwards.schema.json + tools/validate-store.py validate example store and reject invalid fixture (run 51571267730); QML panel implements ssh -L tunnels via transient systemd user units
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 

@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-port-forward
 - **Description:** Network port-forwarding panel for SigmaOS shell — Quickshell app (Panel.qml/Service.qml) for managing forwarded ports
 - **Implementation:** 1 shell script(s), ~79 LOC
-- **Language:** shell · **Maturity:** Alpha
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Language:** shell · **Maturity:** Beta
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** skills: add Pop!_OS and Bodhi Linux parity benchmarks (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,7 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Alpha`
+- **Declared maturity:** `Beta`
+- **Test evidence:** CI store-schema gate: port-forwards.schema.json + tools/validate-store.py validate example store and reject invalid fixture (run 51571267730); QML panel implements ssh -L tunnels via transient systemd user units
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
