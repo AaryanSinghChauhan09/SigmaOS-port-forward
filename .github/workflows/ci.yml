@@ -33,3 +33,25 @@ jobs:
 
       - name: tools-sigmaos.sh syntax check
         run: bash -n tools-sigmaos.sh || true
+
+  store-schema:
+    name: Port-forwards store validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Validate example store
+        run: python3 tools/validate-store.py examples/port-forwards.example.json
+
+      - name: Reject invalid fixture
+        run: |
+          set +e
+          python3 tools/validate-store.py tests/fixtures/invalid-port-forwards.json
+          code=$?
+          set -e
+          if [ "$code" -eq 0 ]; then
+            echo "FAIL: invalid fixture was accepted"; exit 1
+          fi
+          echo "invalid fixture correctly rejected (exit $code)"

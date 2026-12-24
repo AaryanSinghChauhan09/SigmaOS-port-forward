@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "forwards": [
+    {
+      "id": "bad id|with|pipes",
+      "localPort": 0,
+      "sshTarget": "",
+      "remotePort": 99999,
+      "autostart": "yes",
+      "bogusField": true
+    }
+  ]
+}

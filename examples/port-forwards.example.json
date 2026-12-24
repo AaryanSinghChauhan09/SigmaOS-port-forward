@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "forwards": [
+    {
+      "id": "web-3000",
+      "label": "Dev server",
+      "localPort": 3000,
+      "sshTarget": "deploy@example.com",
+      "remoteHost": "127.0.0.1",
+      "remotePort": 8080,
+      "autostart": true,
+      "extraOptions": "-o ServerAliveInterval=30"
+    },
+    {
+      "id": "db-tunnel",
+      "localPort": 5432,
+      "sshTarget": "db.internal",
+      "remoteHost": "localhost",
+      "remotePort": 5432,
+      "autostart": false
+    }
+  ]
+}

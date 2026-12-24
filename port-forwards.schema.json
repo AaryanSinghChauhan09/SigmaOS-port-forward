@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sigmaos.dev/schemas/port-forwards.schema.json",
+  "title": "SigmaOS port-forwards store",
+  "description": "Schema for ~/.config/sigmaos/port-forwards.json written by SigmaOS-port-forward Service.qml. Mirrors normalizeForward() rules in Service.qml.",
+  "type": "object",
+  "required": ["version", "forwards"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "description": "Store format version; only 1 is understood by Service.qml."
+    },
+    "forwards": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/forward" }
+    }
+  },
+  "$defs": {
+    "forward": {
+      "type": "object",
+      "required": ["id", "localPort", "sshTarget"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]*$",
+          "description": "Safe characters only — ids travel through a 'id|unit|port' pipe-delimited protocol in the status poll."
+        },
+        "label": { "type": "string" },
+        "localPort": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "description": "Local listen port; ssh -L spec is localhost:<localPort>."
+        },
+        "sshTarget": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SSH destination, e.g. 'user@host' or a Tailscale MagicDNS name."
+        },
+        "remoteHost": {
+          "type": "string",
+          "description": "Remote-side host the tunnel forwards to; defaults to 'localhost' on the SSH server."
+        },
+        "remotePort": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "description": "Remote-side port; defaults to localPort when absent or invalid."
+        },
+        "autostart": {
+          "type": "boolean",
+          "description": "Start the tunnel automatically when the shell starts."
+        },
+        "extraOptions": {
+          "type": "string",
+          "description": "Extra ssh(1) options appended to the generated command."
+        }
+      }
+    }
+  }
+}

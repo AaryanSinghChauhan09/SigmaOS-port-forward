@@ -8,7 +8,7 @@
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `port-forward` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Inline unit tests in src/
+- **Test Evidence:** Store schema + validator (`tools/validate-store.py`, `port-forwards.schema.json`) exercised in CI against example and invalid fixtures
 - **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
 - **Codebase Footprint:** 1 source file(s), 76 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
